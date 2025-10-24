@@ -83,7 +83,7 @@ export default function Home() {
 
                             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
                                 <Button variant="gradient" size="lg" asChild>
-                                    <a href="/vouches">Vouches →</a>
+                                    <Link to="/vouches">Vouches</Link>
                                 </Button>
                                 <Button variant="outline" size="lg" asChild>
                                     <Link to="/works">View My Work</Link>
