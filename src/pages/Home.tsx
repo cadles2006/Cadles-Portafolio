@@ -76,7 +76,7 @@ export default function Home() {
                             </h1>
                             
                             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-                                About me I am an 18-year-old programmer who has been on the platform for 3 years
+                                I am an 18-year-old programmer who has been on the platform for 3 years
                                 <br />
                                 with experience in multiple projects.
                             </p>
