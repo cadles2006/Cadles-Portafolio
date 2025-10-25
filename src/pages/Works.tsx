@@ -50,26 +50,44 @@ export default function Works() {
     {
       title: "Movement System V1",
       description: "Advanced Movement System V1",
-      tags: ["Movements", "Systems"],
+      tags: ["advanced animations", "userinput service advanced", "Movement"],
       videoUrl: "https://www.youtube.com/embed/Z84mrDWezrc",
       detailUrl: "https://youtu.be/mj6xh7bRNqI",
     },
     {
       title: "Car Chassis Showcase",
-      tags: ["Chassis", "Car", "Roblox Studio"],
+      tags: ["Chassis", "Car", "vehicle system"],
       videoUrl: "https://www.youtube.com/embed/-FwrZjBgIO8",
       detailUrl: "https://youtu.be/NzJQG9jMZMM",
     },
     {
       title: "Car Inventory Vip Comission",
-      tags: ["Car", "VIP", "Roblox Studio"],
+      tags: ["Car", "Inventory", "Data Base", "Profile Store"],
       videoUrl: "https://www.youtube.com/embed/NzJQG9jMZMM",
     },
     {
       title: "Gun System Project V1",
-      tags: ["Gun", "System", "Roblox Studio"],
+      tags: ["Advaced Framework", "Knit", "Fight", "Advanced Animation"],
       videoUrl: "https://www.youtube.com/embed/mj6xh7bRNqI",
       detailUrl: "https://youtu.be/Z84mrDWezrc",
+    },
+    {
+      title: "Tycoon Game",
+      tags: ["Database", "Modular", "UI Animations", "Leaderbord", "Trading", "Tycoon"],
+      videoUrl: "https://www.youtube.com/embed/eAjnVlgLlVI",
+      detailUrl: "https://www.youtube.com/watch?v=eAjnVlgLlVI",
+    },
+    {
+      title: "Placement System",
+      tags: ["Placement", "Modular", "Mobile Support"],
+      videoUrl: "https://www.youtube.com/embed/mPLYtVYNuVM",
+      detailUrl: "https://www.youtube.com/watch?v=mPLYtVYNuVM",
+    },
+    {
+      title: "UI Animations",
+      tags: ["UI Animations", "Modular", "Responsive"],
+      videoUrl: "https://www.youtube.com/embed/hdjqNf6V0dc",
+      detailUrl: "https://www.youtube.com/watch?v=hdjqNf6V0dc",
     },
   ];
 
