@@ -12,7 +12,6 @@ export const Navigation = () => {
   const navLinks = [
     { path: "/", label: "Home" },
     { path: "/works", label: "Works" },
-    { path: "/vouches", label: "Vouches" },
   ];
 
   return (

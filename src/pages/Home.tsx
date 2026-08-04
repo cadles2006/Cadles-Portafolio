@@ -83,9 +83,6 @@ export default function Home() {
 
                             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
                                 <Button variant="gradient" size="lg" asChild>
-                                    <Link to="/vouches">Vouches</Link>
-                                </Button>
-                                <Button variant="outline" size="lg" asChild>
                                     <Link to="/works">View My Work</Link>
                                 </Button>
                             </div>
@@ -99,7 +96,7 @@ export default function Home() {
                             {stats.map((stat, index) => (
                                 <div
                                     key={index}
-                                    className="bg-card border border-border rounded-xl p-8 hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(14,165,233,0.2)]"
+                                    className="bg-card border border-border rounded-xl p-8 hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(162,168,235,0.2)]"
                                 >
                                     <div className="flex flex-col items-center text-center space-y-4">
                                         <div className="p-4 bg-primary/10 rounded-lg">
@@ -131,7 +128,7 @@ export default function Home() {
                             {services.map((service, index) => (
                                 <div
                                     key={index}
-                                    className="relative bg-gradient-to-br from-card/50 to-card border border-border/50 rounded-2xl p-8 hover:border-primary/60 transition-all duration-500 group hover:shadow-[0_0_40px_rgba(14,165,233,0.3)] hover:scale-105 overflow-hidden"
+                                    className="relative bg-gradient-to-br from-card/50 to-card border border-border/50 rounded-2xl p-8 hover:border-primary/60 transition-all duration-500 group hover:shadow-[0_0_40px_rgba(162,168,235,0.3)] hover:scale-105 overflow-hidden"
                                 >
                                     <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl" />
                                     
@@ -237,14 +234,6 @@ export default function Home() {
                         <span className="whitespace-nowrap">
                             © {currentYear} All Rights Reserved.
                         </span>
-                        <span className="hidden sm:inline"> — </span> 
-                        <a href="/terms" className="hover:text-gray-300 transition-colors whitespace-nowrap">
-                            Terms of Service
-                        </a>
-                        <span className="hidden sm:inline"> — </span>
-                        <a href="/privacy" className="hover:text-gray-300 transition-colors whitespace-nowrap">
-                            Privacy Policy
-                        </a>
                     </div>
                 </div>
             </footer>

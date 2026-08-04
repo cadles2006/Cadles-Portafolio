@@ -6,7 +6,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Navigation } from "./components/Navigation";
 import Home from "./pages/Home";
 import Works from "./pages/Works";
-import Vouches from "./pages/Vouches";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -21,7 +20,6 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/works" element={<Works />} />
-          <Route path="/vouches" element={<Vouches />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

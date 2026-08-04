@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Play, Code } from "lucide-react";
+import { ExternalLink, Play } from "lucide-react";
 
 const LazyYoutubeEmbed = ({ embedUrl, title }) => {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -52,13 +52,11 @@ export default function Works() {
       description: "Advanced Movement System V1",
       tags: ["advanced animations", "userinput service advanced", "Movement"],
       videoUrl: "https://www.youtube.com/embed/Z84mrDWezrc",
-      detailUrl: "https://youtu.be/mj6xh7bRNqI",
     },
     {
       title: "Car Chassis Showcase",
       tags: ["Chassis", "Car", "vehicle system"],
       videoUrl: "https://www.youtube.com/embed/-FwrZjBgIO8",
-      detailUrl: "https://youtu.be/NzJQG9jMZMM",
     },
     {
       title: "Car Inventory Vip Comission",
@@ -69,39 +67,27 @@ export default function Works() {
       title: "Gun System Project V1",
       tags: ["Advaced Framework", "Knit", "Fight", "Advanced Animation"],
       videoUrl: "https://www.youtube.com/embed/mj6xh7bRNqI",
-      detailUrl: "https://youtu.be/Z84mrDWezrc",
     },
     {
       title: "Tycoon Game",
       tags: ["Database", "Modular", "UI Animations", "Leaderbord", "Trading", "Tycoon"],
       videoUrl: "https://www.youtube.com/embed/eAjnVlgLlVI",
-      detailUrl: "https://www.youtube.com/watch?v=eAjnVlgLlVI",
     },
     {
       title: "Placement System",
       tags: ["Placement", "Modular", "Mobile Support"],
       videoUrl: "https://www.youtube.com/embed/mPLYtVYNuVM",
-      detailUrl: "https://www.youtube.com/watch?v=mPLYtVYNuVM",
     },
     {
       title: "UI Animations",
       tags: ["UI Animations", "Modular", "Responsive"],
       videoUrl: "https://www.youtube.com/embed/hdjqNf6V0dc",
-      detailUrl: "https://www.youtube.com/watch?v=hdjqNf6V0dc",
     },
   ];
 
   const handleView = (videoUrl) => {
     const standardUrl = videoUrl.replace("/embed/", "/watch?v=");
     window.open(standardUrl, '_blank');
-  };
-
-  const handleDetails = (detailUrl, title) => {
-    if (detailUrl) {
-      window.open(detailUrl, '_blank');
-    } else {
-      alert(`Detalles del proyecto: ${title}`);
-    }
   };
 
   return (
@@ -120,7 +106,7 @@ export default function Works() {
           {projects.map((project, index) => (
             <div
               key={index}
-              className="bg-card border border-border rounded-xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(14,165,233,0.2)]"
+              className="bg-card border border-border rounded-xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(162,168,235,0.2)]"
             >
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="aspect-video bg-muted relative group">
