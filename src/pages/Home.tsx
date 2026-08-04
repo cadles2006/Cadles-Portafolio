@@ -208,7 +208,7 @@ export default function Home() {
                 </section>
             </main>
             
-            <footer className="bg-gray-900 py-6 px-4 border-t border-border/40">
+            <footer className="bg-card py-6 px-4 border-t border-border/40">
                 <div className="container mx-auto max-w-7xl flex flex-col md:flex-row justify-between items-center text-sm">
                     <div className="flex space-x-4 mb-4 md:mb-0">
                         
@@ -244,7 +244,7 @@ export default function Home() {
 
                     </div>
 
-                    <div className="text-gray-400 text-sm flex flex-col sm:flex-row items-center gap-1 sm:gap-3">
+                    <div className="text-muted-foreground text-sm flex flex-col sm:flex-row items-center gap-1 sm:gap-3">
                         <span className="whitespace-nowrap">
                             © {currentYear} All Rights Reserved.
                         </span>
