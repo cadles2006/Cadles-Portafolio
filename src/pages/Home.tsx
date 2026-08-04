@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { Users, FolderGit, Monitor, Code, Smartphone, Zap, Shield, Youtube, Instagram, DollarSign, ArrowUp } from "lucide-react";
+import { Users, FolderGit, Layers, Database, Radio, Car, Smartphone, Terminal, Youtube, ArrowUp } from "lucide-react";
 
 const DiscordSVG = () => (
     <svg className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24">
@@ -30,29 +30,34 @@ export default function Home() {
 
     const services = [
         {
-            icon: Monitor,
-            title: "Game Development",
-            description: "Complete game development from concept to deployment, including mechanics, UI, and optimization.",
+            icon: Layers,
+            title: "Scalable Game Architecture",
+            description: "Clean client-server systems built around modular, reusable components — so your game stays easy to extend as it grows.",
         },
         {
-            icon: Code,
-            title: "Lua Scripting",
-            description: "Advanced Lua scripting for complex game mechanics, data persistence, and server-side logic.",
+            icon: Database,
+            title: "Data & Economy Systems",
+            description: "Exploit-proof save data and in-game economies — cash, purchases, ownership — validated entirely server-side.",
+        },
+        {
+            icon: Radio,
+            title: "Real-Time Networking",
+            description: "Reliable, typed networking and live data sync between server and client for instant, secure gameplay.",
+        },
+        {
+            icon: Car,
+            title: "Property & Vehicle Systems",
+            description: "Zone-based dealerships, purchasable vehicles, and ownership systems for houses and other in-game assets.",
         },
         {
             icon: Smartphone,
             title: "UI/UX Design",
-            description: "Intuitive and beautiful user interfaces that enhance player experience and engagement.",
+            description: "Intuitive, responsive interfaces that make every interaction feel smooth and easy to use.",
         },
         {
-            icon: Zap,
-            title: "Performance Optimization",
-            description: "Expert optimization techniques to ensure smooth gameplay and fast loading times.",
-        },
-        {
-            icon: Shield,
-            title: "Security & Anti-Exploit",
-            description: "Robust security measures and anti-exploit systems to protect your game and players.",
+            icon: Terminal,
+            title: "Admin & Moderation Tools",
+            description: "Custom staff commands and moderation tooling for fast, safe live-game management.",
         },
     ];
     
