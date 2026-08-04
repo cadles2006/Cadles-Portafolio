@@ -18,7 +18,7 @@ export default function Home() {
     const stats = [
         {
             icon: Users,
-            value: "1.2M+",
+            value: "1.6B+",
             label: "Game Visits",
         },
         {
@@ -97,6 +97,15 @@ export default function Home() {
 
                 <section className="py-16 px-4">
                     <div className="container mx-auto max-w-6xl">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl md:text-5xl font-bold mb-4">
+                                My <span className="text-primary">Contributions</span>
+                            </h2>
+                            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+                                A snapshot of my impact across the Roblox platform
+                            </p>
+                        </div>
+
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                             {stats.map((stat, index) => (
                                 <div
