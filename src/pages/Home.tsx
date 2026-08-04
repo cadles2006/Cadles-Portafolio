@@ -88,7 +88,7 @@ export default function Home() {
 
                             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
                                 <Button variant="gradient" size="lg" asChild>
-                                    <Link to="/works">View My Work</Link>
+                                    <Link to="/works">View My Personal Works</Link>
                                 </Button>
                             </div>
                         </div>

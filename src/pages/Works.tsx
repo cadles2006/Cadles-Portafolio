@@ -95,10 +95,10 @@ export default function Works() {
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16 animate-slide-up">
           <h1 className="text-4xl md:text-6xl font-bold mb-4">
-            My <span className="text-primary">Works</span>
+            My Personal <span className="text-primary">Works</span>
           </h1>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            A showcase of my best work in Roblox development, from complete games to custom systems.
+            A showcase of systems I've built on my own, from complete games to custom mechanics.
           </p>
         </div>
 
